@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="wp_black">#000000</color>
+    <color name="wp_key_normal">#2D2D2D</color>
+    <color name="wp_text">#FFFFFF</color>
+    <color name="wp_text_muted">#BDBDBD</color>
+</resources>
